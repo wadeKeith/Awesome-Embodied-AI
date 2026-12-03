@@ -115,13 +115,14 @@ Cheng Yin, Chenyu Yang, Zhiwen Hu, Yunxiang Mi, Weichen Lin, Yimeng Wang.
 - [ ] Blind Dexterous Grasping via Real2Sim2Real Tactile Policy Learning [[Paper Link]](https://arxiv.org/abs/2606.11767) [[Project Link]](https://dex-blind-grasp.github.io/) [2026]
 - [x] FACTR 2: Learning External Force Sensing for Commodity Robot Arms Improves Policy Learning [[Paper Link]](https://arxiv.org/abs/2606.12406) [[Project Link]](https://jasonjzliu.com/factr2) [2026]
 - [ ] Sparse2Act: Learning Action-Aligned Sparse 3D Representations for Cross-Domain Robot Manipulation [[Paper Link]](https://arxiv.org/abs/2606.12759) [2026]
-- [x] EquiDexFlow: Contact-Grounded SE(3)-Equivariant Dexterous Grasp Generative Flows [[Paper Link]](https://arxiv.org/abs/2606.12728) [[Project Link]](https://equidexflow.github.io) [2026]
+- [x] EquiDexFlow: Contact-Grounded SE(3)-Equivariant Dexterous Grasp Generative Flows [[Paper Link]](https://arxiv.org/abs/2606.12728) [[Project Link]](https://clintonenwerem.com/equidexflow/) [2026]
 - [x] Antipodal Robotic Grasping using Generative Residual Convolutional Neural Network [[Paper Link]](https://ieeexplore.ieee.org/abstract/document/9340777) [[Project Link]](https://github.com/skumra/robotic-grasping) [2020]
 - [x] Touch begins where vision ends: Generalizable policies for contact-rich manipulation [[Paper Link]](https://arxiv.org/abs/2506.13762) [[Project Link]](https://github.com/Exiam6/ViTaL) [2025]
 
 ## Brain Models
 
 - [x] Spotter: Let the Embodied Model Lead, and the VLM Reflect for It [[Paper Link]](https://arxiv.org/abs/2609.36808) [[Project Link]](https://github.com/zqc3117/Spotter) [2026]
+- [x] Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents [[Paper Link]](https://arxiv.org/abs/2605.12620) [[Project Link]](https://github.com/nishadsinghi/vegas) [2026]
 - [x] RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning [[Paper Link]](https://arxiv.org/abs/2409.14674) [[Project Link]](https://github.com/sled-group/RACER) [2024]
 - [x] Errors are Useful Prompts: Instruction Guided Task Programming with Verifier-Assisted Iterative Prompting [[Paper Link]](https://arxiv.org/abs/2303.14100) [[Project Link]](https://github.com/ac-rad/xdl-generation) [2023]
 - [x] Generalized Planning in PDDL Domains with Pretrained Large Language Models [[Paper Link]](https://arxiv.org/pdf/2305.11014) [[Project Link]](https://github.com/tomsilver/llm-genplan/) [2023]
@@ -450,6 +451,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 - [ ] BadRobot: Jailbreaking embodied LLMs in the physical world [[Paper Link]](https://arxiv.org/abs/2407.20242) [2024]
 - [ ] HASARD: A Benchmark for Vision-Based Safe Reinforcement Learning in Embodied Agents [[Paper Link]](https://arxiv.org/abs/2503.08241) [2025]
 - [ ] Robo-Troj: Backdoor Attacks Against Robotic Manipulation in the Physical World [[Paper Link]](https://arxiv.org/abs/2504.17070) [2025]
+- [x] LEASH: Stay Safe in Agentic Robotics [[Paper Link]](https://arxiv.org/abs/2611.14115) [[Project Link]](https://github.com/zhuqinfeng1999/LEASH) [2026]
 
 **Trajectory Planning** — adversarial scenarios for autonomous driving trajectory prediction:
 
@@ -526,9 +528,12 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 
 ## Simulators
 
+- [x] RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks [[Paper Link]](https://arxiv.org/abs/2610.18835) [[Project Link]](https://github.com/robosimstudio/robosimstudio) [2026]
 - [x] RoboQuest: Generalist Physical Agents that Search, Inspect and Test [[Paper Link]](https://arxiv.org/abs/2610.10388) [[Project Link]](https://declare-lab.github.io/RoboQuest/) [2026]
 - [x] DuoBench: A Reproducible Benchmark for Bimanual Manipulation in Simulation and the Real World [[Paper Link]](https://arxiv.org/abs/2606.11901) [[Project Link]](https://github.com/RobotControlStack/duobench) [2026]
 - [x] OmniSim [[Project Link]](https://github.com/omnilink-tech/omnisim) [2026]
+- [x] Alloy: A Multi-Material Physics Engine for Robot Learning [[Paper Link]](https://arxiv.org/abs/2611.16312) [[Project Link]](https://github.com/argonrobotics-ai/alloy) [2026]
+- [x] Elastra: A Simulation Framework for Elastic Bodies [[Paper Link]](https://arxiv.org/abs/2611.15112) [[Project Link]](https://github.com/WhymustIhaveaname/elastra) [2026]
 
 - [x] SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation [[Paper Link]](https://arxiv.org/abs/2606.08278) [[Project Link]](https://github.com/physical-superintelligence-lab/SIMPLE) [2026]
 - [ ] An Embodied Simulation Platform, Benchmark, and Data-Efficient Augmentation Framework for Wet-Lab Robotics [[Paper Link]](https://arxiv.org/abs/2606.12936) [2026]
@@ -625,8 +630,14 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 
 ## Toolkits
 
+- [x] Unitree XR Teleop Dataset Auditor: Offline Fail-Closed QA Auditor for xr_teleoperate and televuer Episode Datasets [[Project Link]](https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor) [2026]
+- [ ] Autelica Capture QA API: Per-Second Usable/Unusable QA for Multi-Camera Robot-Learning Capture [[Project Link]](https://app.autelica.com/check/docs/api) [2026]
+- [x] DDBR (robo_vlm_qc): Splice-Safe VLM Trajectory QC and NLE Studio for Embodied AI [[Project Link]](https://github.com/LVultimatefun/DDBR) [2026]
+- [x] OpenZilo: An Open Smart-Ring Platform for Human-Centric Sensing and Interaction with Robots [[Paper Link]](https://arxiv.org/abs/2611.03410) [[Project Link]](https://github.com/ziloai/OpenZilo) [2026]
+- [x] Cerulion: Rust Robot Runtime with Record and Re-execute for CI [[Project Link]](https://github.com/cerulion-inc/cerulion) [2026]
 - [x] Robot Control Stack: A Lean Ecosystem for Robot Learning at Scale [[Paper Link]](https://arxiv.org/abs/2509.14932) [[Project Link]](https://github.com/RobotControlStack/robot-control-stack) [2026]
 - [ ] Physical AI open-source stack map: 49 verified open-source projects across six layers, from simulation to governance [[Project Link]](https://hyperlake.cloud/physical-ai/open-source-stack-map) [2026]
+- [ ] embodied.guide: independent catalogue of humanoids, quadrupeds, arms, hands and 195 robot AI models, every spec with primary source and check date [[Project Link]](https://embodied.guide) [2026]
 - [x] mlx-smolvla [[Project Link]](https://github.com/daniiarabdiev/mlx-smolvla) [2026]
 - [x] RoboSkin ROS 2 Tactile Starter Kit [[Project Link]](https://roboskin.ai/guides/ros2-tactile-sensing) [2026]
 - [x] Provael: Red-team Open Vision-Language-Action Policies in Simulation [[Project Link]](https://github.com/provael/provael) [2026]
@@ -634,6 +645,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 - [x] Yet Another Robotics and Reinforcement learning framework for PyTorch [[Project Link]](https://github.com/stepjam/YARR) [2024]
 - [x] Common Behavior Data [[Project Link]](https://github.com/Koichi3333/common-behavior-data) [2026]
 - [x] Handoff: Offline Quality Checks and Sync Repair for Robot Training Data (LeRobot, MCAP/ROS 2, video) [[Project Link]](https://github.com/ebeirne/handoff) [2026]
+- [x] Cadence: an architecture for a continuous and efficient stream of intelligence [[Paper Link]](https://philpapers.org/rec/MUECAP-2) [[Project Link]](https://github.com/muellerberndt/cadence) [2026]
 
 ## Citation
 
