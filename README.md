@@ -121,6 +121,7 @@ Cheng Yin, Chenyu Yang, Zhiwen Hu, Yunxiang Mi, Weichen Lin, Yimeng Wang.
 
 ## Brain Models
 
+- [x] AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control [[Paper Link]](https://arxiv.org/abs/2611.26613) [[Project Link]](https://github.com/cxcscmu/AgentRoboCritic) [2026]
 - [x] Spotter: Let the Embodied Model Lead, and the VLM Reflect for It [[Paper Link]](https://arxiv.org/abs/2609.36808) [[Project Link]](https://github.com/zqc3117/Spotter) [2026]
 - [x] Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents [[Paper Link]](https://arxiv.org/abs/2605.12620) [[Project Link]](https://github.com/nishadsinghi/vegas) [2026]
 - [x] RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning [[Paper Link]](https://arxiv.org/abs/2409.14674) [[Project Link]](https://github.com/sled-group/RACER) [2024]
