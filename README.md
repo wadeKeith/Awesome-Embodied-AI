@@ -274,6 +274,7 @@ Cheng Yin, Chenyu Yang, Zhiwen Hu, Yunxiang Mi, Weichen Lin, Yimeng Wang.
 
 ## Embodied AI and RL
 
+- [x] llama-lora-finetuner: LoRA Fine-Tuning of Llama 3.1 8B as an ALFWorld Household Task Planner [[Project Link]](https://github.com/yu-ken0207/llama-lora-finetuner) [2026]
 - [ ] Effective Parameters, Real Behavior: Renormalization for Robotics -- From Infinite Electron Mass to Sim-to-Real Gap [[Paper Link]](https://arxiv.org/abs/2607.24079) [2026]
 - [ ] Mana: Dexterous Manipulation of Articulated Tools [[Paper Link]](https://arxiv.org/abs/2606.13677) [[Project Link]](https://zhaohengyin.github.io/mana) [2026]
 - [ ] See Selectively, Act Adaptively: Dual-Level Structural Decomposition for Bimanual Robot Manipulation [[Paper Link]](https://arxiv.org/abs/2606.13279) [2026]
