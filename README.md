@@ -632,6 +632,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 
 ## Toolkits
 
+- [ ] EmbodiedCN: source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources [[Chinese]](https://embodiedcn.com/) [[French — Entropy Robot]](https://entropyrobot.com/) [[Spanish — LookForBot]](https://lookforbot.com/) [2026]
 - [x] Unitree XR Teleop Dataset Auditor: Offline Fail-Closed QA Auditor for xr_teleoperate and televuer Episode Datasets [[Project Link]](https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor) [2026]
 - [ ] Autelica Capture QA API: Per-Second Usable/Unusable QA for Multi-Camera Robot-Learning Capture [[Project Link]](https://app.autelica.com/check/docs/api) [2026]
 - [x] DDBR (robo_vlm_qc): Splice-Safe VLM Trajectory QC and NLE Studio for Embodied AI [[Project Link]](https://github.com/LVultimatefun/DDBR) [2026]
