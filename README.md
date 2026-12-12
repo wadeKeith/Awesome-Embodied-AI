@@ -486,6 +486,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 - [ ] VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models [[Paper Link]](https://arxiv.org/abs/2604.03956) [2026]
 - [ ] Trajectory-Level Redirection Attacks on Vision-Language-Action Models [[Paper Link]](https://arxiv.org/abs/2606.12978) [[Project Link]](https://vla-redirection-attack.github.io/) [2026]
 - [ ] Act on What You See: Unlocking Safe Social Navigation in Vision-Language-Action Models [[Paper Link]](https://arxiv.org/abs/2606.10495) [2026]
+- [x] DTS Robotics Safety Index: Open Robot Controllers Ranked [[Project Link]](https://digitaltwinsecurity.ai/robotics-safety-index/) [2026]
 
 **Human-Agent Interaction** — perceived safety and psychological risks:
 
