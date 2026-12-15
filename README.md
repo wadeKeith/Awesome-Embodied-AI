@@ -121,6 +121,7 @@ Cheng Yin, Chenyu Yang, Zhiwen Hu, Yunxiang Mi, Weichen Lin, Yimeng Wang.
 
 ## Brain Models
 
+- [x] A Simple Yet Effective Agent for Open-World Aerial Object Search [[Paper Link]](https://arxiv.org/abs/2611.34115) [[Project Link]](https://github.com/beilu-zhuma/SimpleUAV) [2026]
 - [x] AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control [[Paper Link]](https://arxiv.org/abs/2611.26613) [[Project Link]](https://github.com/cxcscmu/AgentRoboCritic) [2026]
 - [x] Spotter: Let the Embodied Model Lead, and the VLM Reflect for It [[Paper Link]](https://arxiv.org/abs/2609.36808) [[Project Link]](https://github.com/zqc3117/Spotter) [2026]
 - [x] Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents [[Paper Link]](https://arxiv.org/abs/2605.12620) [[Project Link]](https://github.com/nishadsinghi/vegas) [2026]
