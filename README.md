@@ -196,6 +196,10 @@ Cheng Yin, Chenyu Yang, Zhiwen Hu, Yunxiang Mi, Weichen Lin, Yimeng Wang.
 
 ## VLA Models
 
+- [x] Real-Time VLAs with World Model Foresight [[Paper Link]](https://arxiv.org/abs/2612.17132) [[Project Link]](https://github.com/ky-ji/WM4VLA) [2026]
+- [x] Test-time Sparsity for Extreme Fast Action Diffusion [[Paper Link]](https://arxiv.org/abs/2605.13316) [[Project Link]](https://github.com/ky-ji/Test-time-Sparsity) [2026]
+- [x] Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning [[Paper Link]](https://arxiv.org/abs/2601.12894) [[Project Link]](https://github.com/ky-ji/SAG) [2026]
+- [x] Block-wise Adaptive Caching for Accelerating Diffusion Policy [[Paper Link]](https://arxiv.org/abs/2506.13456) [[Project Link]](https://github.com/ky-ji/BAC) [2025]
 - [ ] π\*0.6: a VLA That Learns From Experience [[Blog Link]](https://arxiv.org/abs/2511.14759) [[Project Link]](https://www.physicalintelligence.company/blog/pistar06) [2025]
 - [ ] Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer [[Paper Link]](https://arxiv.org/abs/2510.03342) [2025]
 - [ ] Igniting VLMs toward the Embodied Space [[Paper Link]](https://arxiv.org/abs/2509.11766) [[Project Link]](https://github.com/X-Square-Robot/wall-x) [2025]
