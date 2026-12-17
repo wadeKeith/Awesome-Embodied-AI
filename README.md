@@ -198,6 +198,7 @@ Cheng Yin, Chenyu Yang, Zhiwen Hu, Yunxiang Mi, Weichen Lin, Yimeng Wang.
 
 - [x] Real-Time VLAs with World Model Foresight [[Paper Link]](https://arxiv.org/abs/2612.17132) [[Project Link]](https://github.com/ky-ji/WM4VLA) [2026]
 - [x] Test-time Sparsity for Extreme Fast Action Diffusion [[Paper Link]](https://arxiv.org/abs/2605.13316) [[Project Link]](https://github.com/ky-ji/Test-time-Sparsity) [2026]
+- [x] DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness [[Paper Link]](https://arxiv.org/abs/2603.07904) [[Project Link]](https://github.com/zhengzihaoPKU/DyQ-VLA) [2026]
 - [x] Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning [[Paper Link]](https://arxiv.org/abs/2601.12894) [[Project Link]](https://github.com/ky-ji/SAG) [2026]
 - [x] Block-wise Adaptive Caching for Accelerating Diffusion Policy [[Paper Link]](https://arxiv.org/abs/2506.13456) [[Project Link]](https://github.com/ky-ji/BAC) [2025]
 - [ ] π\*0.6: a VLA That Learns From Experience [[Blog Link]](https://arxiv.org/abs/2511.14759) [[Project Link]](https://www.physicalintelligence.company/blog/pistar06) [2025]
