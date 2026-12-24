@@ -641,6 +641,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 
 ## Toolkits
 
+- [x] graith: Robot Skill Bundles that Ship a Policy with its Safety Rules and Evaluation Receipts [[Project Link]](https://github.com/darg-labs/graith) [2026]
 - [x] haud: A Safety Shield for Any Robot Policy (RL, LLM Planner or VLA) [[Project Link]](https://github.com/darg-labs/haud) [2026]
 - [x] Can these LeRobot datasets merge? [[Project Link]](https://tryu-ai.github.io/robot-data-planner/merge/) [2026]
 - [x] Panda-BC-Closed-Loop: Reproducible CPU-Only Low-Dim Behavioral Cloning, Content-Addressed Dataset QC, and Deterministic MuJoCo Evaluation Harness [[Project Link]](https://github.com/chaizedong73-arch/panda-bc-closed-loop) [2026]
