@@ -642,6 +642,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 ## Toolkits
 
 - [x] haud: A Safety Shield for Any Robot Policy (RL, LLM Planner or VLA) [[Project Link]](https://github.com/darg-labs/haud) [2026]
+- [x] qnsai-constraint-bench: Zero-Dependency Rust Neuro-Symbolic Safety Envelope Verifier and QUBO Optimizer with C-ABI FFI for Robotics Control Loops [[Project Link]](https://github.com/ofraMesseJ/qnsai-constraint-bench) [2026]
 - [x] Can these LeRobot datasets merge? [[Project Link]](https://tryu-ai.github.io/robot-data-planner/merge/) [2026]
 - [x] Panda-BC-Closed-Loop: Reproducible CPU-Only Low-Dim Behavioral Cloning, Content-Addressed Dataset QC, and Deterministic MuJoCo Evaluation Harness [[Project Link]](https://github.com/chaizedong73-arch/panda-bc-closed-loop) [2026]
 - [ ] EmbodiedCN: source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources [[Chinese]](https://embodiedcn.com/) [[French — Entropy Robot]](https://entropyrobot.com/) [[Spanish — LookForBot]](https://lookforbot.com/) [2026]
