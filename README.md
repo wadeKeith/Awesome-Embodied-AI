@@ -664,6 +664,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 - [x] Handoff: Offline Quality Checks and Sync Repair for Robot Training Data (LeRobot, MCAP/ROS 2, video) [[Project Link]](https://github.com/ebeirne/handoff) [2026]
 - [x] Intelligent Motion ego-dataset-spec: Open JSON Schema (Draft 2020-12) Manifest Validator, 4000×1200 Stereo+IMU SBS Splitter (LeRobot-ready), and Southeast Asia Egocentric Stereo Sample [[Project Link]](https://github.com/intelligent-motion/ego-dataset-spec) [[Dataset]](https://huggingface.co/datasets/intelligent-motion/intelligent-motion-sea-ego-sample) [2026]
 - [x] Cadence: an architecture for a continuous and efficient stream of intelligence [[Paper Link]](https://philpapers.org/rec/MUECAP-2) [[Project Link]](https://github.com/muellerberndt/cadence) [2026]
+- [x] Hand Pose Detection Benchmark: 3D Hand Pose and Camera Tracking from Egocentric Video, Six Methods on 400 EgoDex and EgoVerse Clips [[Project Link]](https://github.com/khoraVIE/Hand-pose-detection-benchmark) [2026]
 
 ## Citation
 
