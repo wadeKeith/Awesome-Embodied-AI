@@ -666,6 +666,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 - [x] Cadence: an architecture for a continuous and efficient stream of intelligence [[Paper Link]](https://philpapers.org/rec/MUECAP-2) [[Project Link]](https://github.com/muellerberndt/cadence) [2026]
 - [x] Hand Pose Detection Benchmark: 3D Hand Pose and Camera Tracking from Egocentric Video, Six Methods on 400 EgoDex and EgoVerse Clips [[Project Link]](https://github.com/khoraVIE/Hand-pose-detection-benchmark) [2026]
 - [x] itwalks: Agent Skill that Finds and Tests a Walking Gait for a Small Servo Robot in MuJoCo, with a 3D Page and Sketches for Arduino, ESP32 and Pico [[Project Link]](https://github.com/abdumutalipabay0/itwalks) [2026]
+- [x] Simulusion: A Modular PyTorch Library for World Models, with Dreamer, PlaNet, IRIS, DIAMOND, Genie and LeWorldModel behind One API, LeRobot Dataset Import and Goal-Reaching Planning [[Project Link]](https://github.com/ParamThakkar123/simulusion) [2026]
 
 ## Citation
 
