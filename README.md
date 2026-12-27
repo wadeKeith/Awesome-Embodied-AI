@@ -397,7 +397,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 
 **Auditory Perception** — voice command injection, audio adversarial examples, and defenses:
 
-- [ ] Hidden voice commands [[Paper Link]](https://arxiv.org/abs/1708.09537) [2016]
+- [ ] Hidden voice commands [[Paper Link]](https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/carlini) [2016]
 - [ ] Devil's Whisper: A General Approach for Physical Adversarial Attacks against Commercial Black-box Speech Recognition Devices [[Paper Link]](https://arxiv.org/abs/2002.09765) [2020]
 - [ ] SpecPatch: Human-in-the-loop adversarial audio spectrogram patch attack on speech recognition [[Paper Link]](https://arxiv.org/abs/2211.08145) [2022]
 - [ ] TrojanModel: A practical trojan attack against automatic speech recognition systems [[Paper Link]](https://ieeexplore.ieee.org/document/10179331) [2023]
@@ -572,7 +572,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 - [x] RoboGen: Towards Unleashing Infinite Data for Automated Robot Learning via Generative Simulation [[Paper Link]](https://arxiv.org/pdf/2311.01455) [[Project Link]](https://robogen-ai.github.io) [2023]
 - [x] Genesis: A Universal and Generative Physics Engine for Robotics and Beyond [[Project Link]](https://github.com/Genesis-Embodied-AI/Genesis) [2025]
 - [x] Webots: open-source robot simulator [[Paper Link]](https://cyberbotics.com/doc/reference/index) [[Project Link]](https://github.com/cyberbotics/webots) [2018]
-- [x] Unity: A General Platform for Intelligent Agents [[Paper Link]](https://arxiv.org/pdf/1809.02627) [[Project Link]](https://github.com/Unity-Technologies/ml-agents) [2020]
+- [x] Unity: A General Platform for Intelligent Agents [[Paper Link]](https://arxiv.org/pdf/1809.02627) [[Project Link]](https://github.com/Unity-Technologies/ml-agents) [2018]
 - [x] ThreeDWorld: A Platform for Interactive Multi-Modal Physical Simulation [[Paper Link]](https://arxiv.org/pdf/2007.04954) [[Project Link]](https://github.com/threedworld-mit/tdw) [2021]
 - [x] iGibson 1.0: A Simulation Environment for Interactive Tasks in Large Realistic Scenes [[Paper Link]](https://arxiv.org/pdf/2012.02924) [[Project Link]](https://svl.stanford.edu/igibson/) [2021]
 - [x] SAPIEN: A SimulAted Part-based Interactive ENvironment [[Paper Link]](https://openaccess.thecvf.com/content_CVPR_2020/papers/Xiang_SAPIEN_A_SimulAted_Part-Based_Interactive_ENvironment_CVPR_2020_paper.pdf) [[Project Link]](https://sapien.ucsd.edu) [2020]
@@ -643,7 +643,6 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 
 - [x] graith: Robot Skill Bundles that Ship a Policy with its Safety Rules and Evaluation Receipts [[Project Link]](https://github.com/darg-labs/graith) [2026]
 - [x] haud: A Safety Shield for Any Robot Policy (RL, LLM Planner or VLA) [[Project Link]](https://github.com/darg-labs/haud) [2026]
-- [x] qnsai-constraint-bench: Zero-Dependency Rust Neuro-Symbolic Safety Envelope Verifier and QUBO Optimizer with C-ABI FFI for Robotics Control Loops [[Project Link]](https://github.com/ofraMesseJ/qnsai-constraint-bench) [2026]
 - [x] Can these LeRobot datasets merge? [[Project Link]](https://tryu-ai.github.io/robot-data-planner/merge/) [2026]
 - [x] Panda-BC-Closed-Loop: Reproducible CPU-Only Low-Dim Behavioral Cloning, Content-Addressed Dataset QC, and Deterministic MuJoCo Evaluation Harness [[Project Link]](https://github.com/chaizedong73-arch/panda-bc-closed-loop) [2026]
 - [ ] EmbodiedCN: source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources [[Chinese]](https://embodiedcn.com/) [[French — Entropy Robot]](https://entropyrobot.com/) [[Spanish — LookForBot]](https://lookforbot.com/) [2026]
@@ -658,7 +657,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 - [x] mlx-smolvla [[Project Link]](https://github.com/daniiarabdiev/mlx-smolvla) [2026]
 - [x] RoboSkin ROS 2 Tactile Starter Kit [[Project Link]](https://roboskin.ai/guides/ros2-tactile-sensing) [2026]
 - [x] Provael: Red-team Open Vision-Language-Action Policies in Simulation [[Project Link]](https://github.com/provael/provael) [2026]
-- [x] PyRep: Bringing V-REP to Deep Robot Learning [[Paper Link]](https://arxiv.org/abs/1906.11176) [[Project Link]](https://github.com/stepjam/PyRep) [2024]
+- [x] PyRep: Bringing V-REP to Deep Robot Learning [[Paper Link]](https://arxiv.org/abs/1906.11176) [[Project Link]](https://github.com/stepjam/PyRep) [2019]
 - [x] Yet Another Robotics and Reinforcement learning framework for PyTorch [[Project Link]](https://github.com/stepjam/YARR) [2024]
 - [x] Common Behavior Data [[Project Link]](https://github.com/Koichi3333/common-behavior-data) [2026]
 - [x] Handoff: Offline Quality Checks and Sync Repair for Robot Training Data (LeRobot, MCAP/ROS 2, video) [[Project Link]](https://github.com/ebeirne/handoff) [2026]
