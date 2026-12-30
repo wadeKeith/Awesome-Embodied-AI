@@ -314,6 +314,7 @@ Cheng Yin, Chenyu Yang, Zhiwen Hu, Yunxiang Mi, Weichen Lin, Yimeng Wang.
 
 ## Interaction and Humanoids
 
+- [x] Gamma-Zero (γ₀): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation [[Paper Link]](https://arxiv.org/abs/2612.44265) [[Project Link]](https://github.com/Gamma-Robot/Gamma-Zero) [2026]
 - [ ] MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation [[Paper Link]](https://arxiv.org/abs/2606.09215) [2026]
 - [ ] GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains [[Paper Link]](https://arxiv.org/abs/2606.10449) [2026]
 - [x] RoboNaldo: Accurate, Stable and Powerful Humanoid Soccer Shooting via Motion-Guided Curriculum Reinforcement Learning [[Paper Link]](https://arxiv.org/abs/2606.11092) [[Project Link]](https://opendrivelab.com/RoboNaldo) [2026]
