@@ -539,6 +539,7 @@ As embodied AI systems are deployed in safety-critical environments (autonomous 
 
 ## Simulators
 
+- [x] BotsTest AI Lab: Zero-Install Browser Robotics Simulation Workbench Running MuJoCo 4.2.0 WASM & Rapier3D Across 74 Menagerie Robots and 3-Tier Tasks [[Project Link]](https://ai.botstest.com/) [2026]
 - [x] RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks [[Paper Link]](https://arxiv.org/abs/2612.26252) [[Project Link]](https://github.com/Elvin-yk/RoboRookie) [2026]
 - [x] EmbodiedOSWorld: A Composable Indoor–Outdoor Test Environment for Agentic Operating Systems for Embodied AI [[Project Link]](https://github.com/enkerewpo/EmbodiedOSWorld) [2026]
 - [x] RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks [[Paper Link]](https://arxiv.org/abs/2610.18835) [[Project Link]](https://github.com/robosimstudio/robosimstudio) [2026]
